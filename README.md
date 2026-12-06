@@ -37,7 +37,7 @@
 
 Проект-финалист хакатона ЮKassa. Консультант помогает рассчитать количество плитки, проверить остатки и подобрать замену. В тестовом режиме заказ передаётся в 1С:УНФ, а счёт выставляется через MCP ЮKassa. Работала над дизайном и реализацией витрины, чата и корзины.
 
-[Открыть демовитрину](https://supported-coming-mountain-brought.trycloudflare.com/) · [Видео защиты](https://github.com/Diana-Troyanova/red-yookassa/releases/tag/demo-video)
+[Открыть демовитрину](https://supported-coming-mountain-brought.trycloudflare.com/) · [Видео защиты](https://github.com/Diana-Troyanova/red-yookassa/releases/tag/demo-video) · [Командный репозиторий](https://github.com/funkovx/mcp-yookassa)
 
 **[MyNissan](https://github.com/Diana-Troyanova/mynissan)**  
 
