@@ -25,7 +25,19 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoColor=white)
 
-### ✦ Проекты:
+## Проекты
+
+### [Макет+ · Афиша ИНТЦ «Сириус»](https://github.com/Diana-Troyanova/maket-plus-sirius)
+
+Командный проект «Макет+» от Сбера. Цифровая афиша с подборкой событий недели, карточками мероприятий и подачей заявок. Работала над дизайном афиши и развёрнутых карточек в Figma.
+
+[Открыть сайт](https://z333.ru) · [Командный репозиторий](https://github.com/programishka/intc_sirius_maket_plus)
+
+### [ReD · ИИ-консультант магазина стройматериалов](https://github.com/Diana-Troyanova/red-yookassa)
+
+Проект-финалист хакатона ЮKassa. Консультант помогает рассчитать количество плитки, проверить остатки и подобрать замену. В тестовом режиме заказ передаётся в 1С:УНФ, а счёт выставляется через MCP ЮKassa. Работала над дизайном и реализацией витрины, чата и корзины.
+
+[Открыть демовитрину](https://supported-coming-mountain-brought.trycloudflare.com/) · [Видео защиты](https://github.com/Diana-Troyanova/red-yookassa/releases/tag/demo-video)
 
 **[MyNissan](https://github.com/Diana-Troyanova/mynissan)**  
 
@@ -39,7 +51,12 @@
 
 Многостраничный сайт строительной лаборатории с каталогом услуг, инженерным справочником и калькуляторами: уплотнение грунта, масса арматуры и объём бетона. Проект находится в разработке.  
 **Стек:** Figma, HTML, CSS, JavaScript, SVG.  
-[Открыть сайт](https://stroylabexpert-maket-b74c.plumhumor2.chatgpt.site)
+[Открыть сайт](https://stroylabexpert-review.plumhumor2.chatgpt.site/)
+
+## Достижения
+
+- Финалистка хакатона [«Агентизация платежей с MCP ЮKassa»](https://promo.yookassa.ru/mcphackaton), 2026. Командный проект [ReD](https://github.com/Diana-Troyanova/red-yookassa).
+- Финалистка кейс-чемпионата [Changellenge >> Cup Moscow 2026](https://changellenge.com/championships/changellenge-cup-moscow-2026/).
 
 ---
 
