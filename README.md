@@ -27,19 +27,19 @@
 
 ## Проекты
 
-### [Макет+ · Афиша ИНТЦ «Сириус»](https://github.com/Diana-Troyanova/maket-plus-sirius)
+### [1. Макет+ · Афиша ИНТЦ «Сириус»](https://github.com/Diana-Troyanova/maket-plus-sirius)
 
 Цифровая афиша ИНТЦ «Сириус» в рамках «Макет+» от Сбера в Сочи и aaa.design. Афиша помогает найти событие по теме, посмотреть программу и перейти к регистрации. В команде работала над UX/UI афиши и страниц мероприятий в Figma.
 
 [Открыть сайт](https://z333.ru) · [Командный репозиторий](https://github.com/programishka/intc_sirius_maket_plus)
 
-### [ReD · ИИ-консультант магазина стройматериалов](https://github.com/Diana-Troyanova/red-yookassa)
+### [2. ReD · ИИ-консультант магазина стройматериалов](https://github.com/Diana-Troyanova/red-yookassa)
 
 Проект-финалист трека «Интегратор» хакатона ЮKassa. Консультант рассчитывает количество плитки, проверяет остатки, предлагает замену и подбирает сопутствующие материалы. В тестовом режиме заказ передаётся в 1С:УНФ, а счёт выставляется через MCP ЮKassa. Работала над дизайном и реализацией витрины, чата и корзины.
 
 [Открыть демовитрину](https://supported-coming-mountain-brought.trycloudflare.com/) · [Видео защиты](https://github.com/Diana-Troyanova/red-yookassa/releases/tag/demo-video) · [Командный репозиторий](https://github.com/funkovx/mcp-yookassa)
 
-**[MyNissan](https://github.com/Diana-Troyanova/mynissan)**  
+### [3. MyNissan](https://github.com/Diana-Troyanova/mynissan)
 
 Веб-приложение для Nissan Leaf и Nissan Ariya: интерактивные 3D-модели, показатели батареи, планирование поездок и журнал обслуживания. Для знакомства с интерфейсом доступен демонстрационный режим.  
 **Стек:** Figma, HTML, CSS, JavaScript, Three.js, WebGL, localStorage.  
@@ -47,7 +47,7 @@
 
 
 
-**[СтройЛабЭксперт](https://github.com/Diana-Troyanova/stroylab-expert)**
+### [4. СтройЛабЭксперт](https://github.com/Diana-Troyanova/stroylab-expert)
 
 Многостраничный сайт строительной лаборатории с каталогом услуг, инженерным справочником и калькуляторами: уплотнение грунта, масса арматуры и объём бетона. Проект находится в разработке.  
 **Стек:** Figma, HTML, CSS, JavaScript, SVG.  
