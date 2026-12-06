@@ -56,7 +56,7 @@
 ## Достижения
 
 - Финалистка хакатона [«Агентизация платежей с MCP ЮKassa»](https://promo.yookassa.ru/mcphackaton), 2026. Командный проект [ReD](https://github.com/Diana-Troyanova/red-yookassa).
-- Финалистка кейс-чемпионата [Changellenge >> Cup Moscow 2026](https://changellenge.com/championships/changellenge-cup-moscow-2026/).
+- Финалистка [Changellenge >> Cup Moscow 2026 для студентов колледжей](https://changellenge.com/championships/changellenge-cup-moscow-2026-spo/). В кейсе ВТБ о развитии банковских продуктов для предпринимателей команда предложила налоговый календарь в «ВТБ Бизнес» с напоминаниями о сроках и обменом платежами с 1С через «ДиректБанк». Я проработала сценарии для бухгалтера и руководителя и план пилота.
 
 ---
 
