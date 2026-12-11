@@ -57,8 +57,6 @@
 
 ИИ-помощник по домашним рецептам, созданный на интенсиве Сбера SKILLS HUB. Подбирает блюда по продуктам и времени, показывает пошаговые рецепты и примерное КБЖУ, пересчитывает ингредиенты на нужное число порций.
 
-**Стек:** Python, FastAPI, LangChain, LangGraph, Qwen3 через Ollama, React, A2UI.
-
 ## Достижения
 
 - Финалистка хакатона [«Агентизация платежей с MCP ЮKassa»](https://promo.yookassa.ru/mcphackaton), 2026. Командный проект [ReD](https://github.com/Diana-Troyanova/red-yookassa). [Сертификат финалиста](certificates/yookassa-finalist.pdf).
