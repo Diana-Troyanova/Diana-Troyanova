@@ -31,7 +31,7 @@
 
 Цифровая афиша ИНТЦ «Сириус» в рамках «Макет+» от Сбера в Сочи и aaa.design. Афиша помогает найти событие по теме, посмотреть программу и перейти к регистрации. В команде работала над UX/UI афиши и страниц мероприятий в Figma.
 
-[Открыть сайт](https://z333.ru) · [Командный репозиторий](https://github.com/programishka/intc_sirius_maket_plus)
+[Открыть сайт](https://maket-plus-sirius-team.plumhumor2.chatgpt.site/) · [Командный репозиторий](https://github.com/programishka/intc_sirius_maket_plus)
 
 ### [2. ReD · ИИ-консультант магазина стройматериалов](https://github.com/Diana-Troyanova/red-yookassa)
 
